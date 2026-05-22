@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meghana & Co</title>
+
+  <!-- Bootstrap 5 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Material Icons -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- message bar -->
+  <div class="announcement-bar text-center py-2 position-relative">
+    <span class="small text-uppercase fw-semibold letter-space">Mother's Day Special: 20% Off All Bouquets with code MOM20</span>
+    <button class="btn-close btn-close-white announcement-close"></button>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+    <div class="container">
+      <div class="d-flex align-items-center gap-2">
+        <button class="btn icon-btn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <button class="btn icon-btn">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </div>
+      <a class="navbar-brand mx-auto" href="#">
+        <img src="images/logo.png" alt="Logo" class="logo-img">
+      </a>
+      <button class="btn position-relative icon-btn">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span class="cart-badge"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Meghana & Co</h5>
+      <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="offcanvas"
+      ></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <ul class="nav flex-column gap-2">
+        <li class="nav-item">
+          <a href="#" class="nav-link active-link"><span class="material-symbols-outlined">local_florist</span>Boutique</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link"><span class="material-symbols-outlined">celebration</span>Occasions</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link"><span class="material-symbols-outlined">card_membership</span>Subscription</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link"><span class="material-symbols-outlined">menu_book</span>Journal</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link"><span class="material-symbols-outlined">person</span>Account</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-6 text-center text-lg-start reveal">
+          <h1 class="hero-title">
+            Celebrate Her with Artfully Curated
+            <span class="fst-italic">Blooms</span>
+          </h1>
+          <p class="hero-text">Honor the special women in your life with our exclusive Mother's Day collection.Use code <strong>MOM20</strong> for 20% off our most loved arrangements.</p>
+          <a href="#" class="btn primary-btn">Shop Collection</a>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0 reveal">
+
+          <div class="hero-image-wrapper floating">
+            <img src="images/hero.png" class="img-fluid hero-image" alt="Flowers"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-5 reveal">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">local_shipping</span>
+            </div>
+            <h5>Free Delivery</h5>
+            <p>Complimentary shipping on all curated orders over Rs.5000.00</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">psychiatry</span>
+            </div>
+            <h5>Fresh Flowers</h5>
+            <p>Sourced daily from sustainable local floral growers.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+            <div class="feature-icon">
+              <span class="material-symbols-outlined">lock</span>
+            </div>
+            <h5>Secure Payment</h5>
+            <p>Encrypted transactions for a worry-free boutique experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product list -->
+  <section class="py-5 reveal">
+    <div class="container">
+      <div class="text-center mb-5"><h2 class="section-title">New Arrivals</h2></div>
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-md-6">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img src="images/flower1.png" class="img-fluid product-image" alt="Flowers"/>
+              <span class="badge sale-badge">Sale</span>
+              <button class="btn cart-btn">
+                <span class="material-symbols-outlined">add_shopping_cart</span>
+              </button>
+            </div>
+            <div class="pt-3">
+              <div class="star">
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+              </div>
+              <h5 class="product-title">Blush Morning</h5>
+              <p class="product-price">
+                Rs.3000.00
+                <span>Rs. 3600.00</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-6">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img src="images/flower2.png" class="img-fluid product-image" alt="Flowers"/>
+              <span class="badge moms-badge">Mother's Day Pick</span>
+              <button class="btn cart-btn">
+                <span class="material-symbols-outlined">add_shopping_cart</span>
+              </button>
+            </div>
+            <div class="pt-3">
+              <div class="star">
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined filled">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <h5 class="product-title">Pure Serenity</h5>
+              <p class="product-price">
+                Rs.1200.00
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo -->
+  <section class="promo-section reveal">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="images/flower3.png" class="img-fluid promo-image" alt="Flowers"/>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="promo-title">
+            The Freshness <br>
+            <span class="fst-italic fw-normal">Promise</span>
+          </h2>
+          <ul class="promo-list">
+            <li>
+              <span class="material-symbols-outlined">check_circle</span>
+              Hand-picked every morning by our artisan florists.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">check_circle</span>
+              Delivered in sustainable packaging.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">check_circle</span>
+              Guaranteed freshness for 7 days.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonial-section reveal">
+    <div class="container text-center">
+      <span class="material-symbols-outlined quote-icon">format_quote</span>
+      <p class="testimonial-text">The arrangement was more beautiful than I could have imagined. Every petal felt like it was placed with absolute care and intention.</p>
+      <span class="material-symbols-outlined quote-icon">format_quote</span>
+      <h6 class="mb-1">ELEANOR VANCE</h6>
+      <small>Verified Collector</small>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section reveal">
+    <div class="container">
+      <div class="newsletter-box text-center">
+        <h2 class="section-title mb-3">
+          A Journal for Mom
+        </h2>
+        <p class="mb-4">
+          Subscribe for Mother's Day floral care tips,
+          gift guides, and exclusive early access.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" class="form-control" placeholder="Your email address">
+          <button class="btn primary-btn w-100 mt-3">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- page footer -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <img src="images/logo.png" class="footer-logo" alt="Logo">
+          <p class="footer-text">
+            Artfully Curated Blooms.
+            Crafting moments of ephemeral beauty.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Shop</h6>
+          <ul class="footer-links">
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Seasonal</a></li>
+            <li><a href="#">Subscriptions</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Support</h6>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Floral Care</a></li>
+            <li><a href="#">Shipping</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        2024 Meghana & Co. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
